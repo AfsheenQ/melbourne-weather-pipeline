@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: melbourne_weather
+    database: jaffle-shop-495613
+    schema: melbourne_weather
+    tables:
+      - name: raw_daily_weather
+        description: "Raw daily temperature data for Melbourne from Open-Meteo API"

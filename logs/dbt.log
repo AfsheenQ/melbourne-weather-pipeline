@@ -1,0 +1,39 @@
+==================== 2026-07-16T01:03:34.440771Z | 019f6873-4c25-73c1-9fa5-7535ad59728e ====================
+01:03:34.441037 [info ]: Installing dbt project and profile setup
+01:03:34.471060 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+01:03:34.471374 [info ]: Success Project created successfully!
+01:03:34.471492 [info ]: Info Project name: melbourne_weather
+01:03:34.471666 [info ]: Info Project directory: melbourne_weather
+01:03:34.471776 [info ]: Info Setting up your profile...
+01:03:34.472594 [info ]: Loading ~/.dbt/profiles.yml
+01:03:34.473399 [info ]: Info Creating new profile...
+01:03:40.854001 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+01:07:48.631491 [info ]: Success Profile written to C:\Users\afshe\.dbt\profiles.yml
+01:07:48.631802 [info ]: Validating profile inputs, adapters, and connection
+
+01:07:48.631976 [info ]: dbt-fusion 2.0.0-preview.190
+01:07:48.632388 [info ]: Started loading project
+01:07:48.634069 [info ]: Loading ~/.dbt/profiles.yml
+01:07:48.635128 [info ]: Finished loading project [  0.00s]
+01:07:48.635313 [info ]: Started debugging
+01:07:48.635507 [info ]: Debugging profile: dev
+01:07:48.635667 [info ]: Debugging dbt version: 2.0.0-preview.190
+01:07:48.635782 [info ]: Debugging platform: windows x86_64 (windows)
+01:07:48.635917 [info ]: Debugging adapter type: bigquery (remote)
+01:07:48.688060 [info ]: Debugging dependencies:
+  git: OK
+01:07:48.688465 [info ]: Debugging connection:
+  "database": "jaffle-shop-495613",
+  "schema": "melbourne_weather",
+  "method": "service-account",
+  "location": "australia-southeast2",
+  "dataproc_batch": null
+01:08:02.167580 [debug]: Query executed on node unknown:
+select 1 as id
+01:08:02.167744 [info ]: Debugging connection test: OK
+01:08:02.168255 [info ]: Debugged All checks passed!
+01:08:02.168611 [info ]: Finished debugging [ 13.53s]
+01:08:02.951626 [info ]: New version available 2.0.0-preview.199 (run `dbt system update`)
+01:08:02.973454 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [4m 29s]
