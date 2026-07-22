@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: mart_monthly_weather_summary
+    description: "Monthly weather summary for Melbourne"
+    columns:
+      - name: year
+        description: "The year of the weather data"
+        tests:
+          - not_null
+      - name: month_int
+        description: "numerical month of the year"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1
+                max_value: 12
+      - name: avg_max_temp
+        description: "Average maximum temperature for the month"
+      - name: avg_min_temp
+        description: "Average minimum temperature for the month"
+      - name: max_temp
+        description: "Maximum temperature for the month"
+      - name: min_temp
+        description: "Minimum temperature for the month"
